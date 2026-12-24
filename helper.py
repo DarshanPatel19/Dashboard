@@ -10,9 +10,9 @@ from dateutil.relativedelta import relativedelta
 import time
 
 symbolNamesToDropdown = next(os.walk('./Symbols'))[1]
-watchListToDropDown = pd.read_csv('./Watchlist/Watchlist.csv').columns.to_list()
+watchListToDropDown = pd.read_csv('./watchlist/watchlist.csv').columns.to_list()
 electionInfoDf = pd.read_csv('./elections/ElectionDates.csv')
-specialDaysToDropdown = list(map(str.upper, pd.read_csv('./SpecialDays/SpecialDays.csv').columns))
+specialDaysToDropdown = list(map(str.upper, pd.read_csv('./specialDays/specialDays.csv').columns))
 weekDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
 tradingDays = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
 calenderDays = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
