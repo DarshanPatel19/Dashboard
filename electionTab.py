@@ -1269,7 +1269,7 @@ def exitPollReturns(symbolNameToPlotValue, startDate,
     
     for electionDate in electionDatesList:
         electionDate = pd.to_datetime(electionDate, format='%Y-%m-%d')
-        exitPollsDatatable.loc[returnDfIndex] = [pd.to_datetime(electionDate, format='%Y-%m-%d').strftime('%d-%m-%Y'), np.NaN, np.NaN]
+        exitPollsDatatable.loc[returnDfIndex] = [pd.to_datetime(electionDate, format='%Y-%m-%d').strftime('%d-%m-%Y'), np.nan, np.nan]
         # If Election Date not present, get next Date 
         if(electionDate not in symboldf['Date'].values):
             while(electionDate not in symboldf['Date'].values):
@@ -1399,7 +1399,7 @@ trendType
             elif(trendType=='Any'):
                 columnsValueDict[key] = round(yearlyMaxDrop, 2)
             else:
-                columnsValueDict[key] = np.NaN
+                columnsValueDict[key] = np.nan
         
         prevClose = data.loc[len(data)-1]['Close']  
     
