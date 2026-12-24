@@ -1445,7 +1445,7 @@ def displayScenario(symbolNameToPlotValue, chartScaleValue,
 
             rankingList1, rankingList2, rankingList3, rankingList4, rankingList5 = list(), list(), list(), list(), list()
             tempDict = dict()
-            symbolsToPlot = pd.read_csv('./Watchlist' + '//' + 'Watchlist.csv')[watchlistMomentumToPlotValue].unique()
+            symbolsToPlot = pd.read_csv('./watchlist/watchlist.csv')[watchlistMomentumToPlotValue].unique()
 
             for symbol in symbolsToPlot:
                 if symbol in symbolNamesToDropdown:
@@ -1557,7 +1557,7 @@ def displayScenario(symbolNameToPlotValue, chartScaleValue,
                 col4 = f'{watchListPercentageReturnMonthValue3} Month__' if watchListPercentageReturnMonthValue3 < 2 else f'{watchListPercentageReturnMonthValue3} Months__'
 
             tempDict = dict()
-            symbolsToPlot = pd.read_csv('./Watchlist' + '//' + 'Watchlist.csv')[watchlistPercentageReturnToPlotValue].unique()
+            symbolsToPlot = pd.read_csv('./watchlist/watchlist.csv')[watchlistPercentageReturnToPlotValue].unique()
             watchlistSymbolCount = 0
 
             for symbol in symbolsToPlot:
