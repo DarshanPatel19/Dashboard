@@ -1839,7 +1839,7 @@ def display_daily(
         """
         dfForSpecialDayProbabilityChart = df.copy(deep=True)
         dfForSpecialDayProbabilityChart = dfForSpecialDayProbabilityChart.dropna().reset_index().drop('index', axis=1)
-        specialDayDates = pd.read_csv('./SpecialDays/SpecialDays.csv').apply(pd.to_datetime, format='%d-%m-%Y', axis=1)
+        specialDayDates = pd.read_csv('./specialDays/specialDays.csv').apply(pd.to_datetime, format='%d-%m-%Y', axis=1)
         specialDayDates.columns = specialDaysToDropdown
 
         zerosList = [0.0]*specialDayRangeOfDaysValue
@@ -2349,9 +2349,9 @@ def displayDailyVsMonthly(symbolNameToPlotValue, chartScaleValue,
                 if(df1.loc[first_index - 1]['Date'].month == 12):
                     startVal = df1.loc[first_index - 1]['Close']
                 else:
-                    startVal = np.NaN    
+                    startVal = np.nan    
             else:
-                startVal = np.NaN
+                startVal = np.nan
 
             endVal = tempdf.reset_index(drop=True).iloc[-1]['Close']
            
@@ -2359,7 +2359,7 @@ def displayDailyVsMonthly(symbolNameToPlotValue, chartScaleValue,
                 returnVal = 100 * ((endVal - startVal) / startVal)
                 returnVal = round(returnVal, 2)
             else:
-                returnVal = np.NaN
+                returnVal = np.nan
 
             monthlyReturnsList.append(returnVal)
             yearlyReturnsList.append(tempdf.iloc[-1]['YearlyReturnPercentage'])
