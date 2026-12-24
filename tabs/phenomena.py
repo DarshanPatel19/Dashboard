@@ -506,9 +506,9 @@ def display_phenomena(symbolNameToPlotValue, startDate, endDate,
     
     final_df = final_df_2 = pd.DataFrame()
     df_columns = [' ']
-    df_data = [np.NaN]
+    df_data = [np.nan]
     df_columns_2 = [' ']
-    df_data_2 = [np.NaN]
+    df_data_2 = [np.nan]
 
     # Create MultiIndex combined and Filtered Table
     if len(data) > 0:
