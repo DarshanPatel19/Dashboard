@@ -454,7 +454,7 @@ def displayExpiryDayReturns(
                         if(len(data)>1):
                             startValue = data.loc[0]['Close']
                             endValue = data.loc[1]['Close']
-                        percentageReturn = round(((endValue-startValue)/startValue)*100,2) if len(data)==2 else np.NaN
+                        percentageReturn = round(((endValue-startValue)/startValue)*100,2) if len(data)==2 else np.nan
 
                     elif(expiryReturnPercentageBasis==1):
                         startValue = data.loc[0]['Open']
@@ -466,7 +466,7 @@ def displayExpiryDayReturns(
                         endValue = data.loc[0]['High']
                         percentageReturn = round(((endValue-startValue)/startValue)*100,2)
                     
-                    if(percentageReturn!=np.NaN):    
+                    if(percentageReturn!=np.nan):    
                         expiryReturnsDict[dates] = [percentageReturn, int(data.loc[0]['ExpiryWeekNumberMonthly'])]
             
             if (len(expiryReturnsDict) > 0):
